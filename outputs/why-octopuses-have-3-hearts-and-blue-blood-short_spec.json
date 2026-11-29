@@ -1,0 +1,75 @@
+{
+  "video_title": "Why Octopuses Have 3 Hearts and Blue Blood! #Shorts",
+  "niche": "street_pop",
+  "layout": "split_contrast",
+  "hook_text": "3 HEARTS! BLUE BLOOD!",
+  "sub_label": "",
+  "kicker_badge": "OCEAN ANIMAL SECRET",
+  "palette": {
+    "bg_primary": "#FFF3B0",
+    "bg_secondary": "#A5F3FC",
+    "accent": "#FFD60A",
+    "accent_alt": "#FF3366",
+    "text_primary": "#FFFFFF",
+    "text_muted": "#0F172A",
+    "badge_bg": "#FF3366",
+    "badge_text": "#FFFFFF",
+    "bright": true,
+    "mood": "Vibrant street-food energy: high-chroma mango yellow, tropical turquoise, and chili coral"
+  },
+  "typography": {
+    "display_font": "Impact / Arial Black / Segoe UI Black (ultra-bold condensed/geometric sans)",
+    "secondary_font": "Segoe UI / Bahnschrift (clean humanist sans for kicker & sub-label)",
+    "hierarchy_rule": "Display hook occupies ~35-45% of canvas height; maximum 2-4 words for instant mobile readability."
+  },
+  "composition": {
+    "canvas": "1280x720 (16:9 YouTube standard)",
+    "archetype": "Asymmetric Split Contrast",
+    "rationale": "Uses strong left-to-right reading hierarchy: bold typographic hook on the left 55% and focal visual/subject on the right, keeping bottom-right safe from YouTube's timestamp.",
+    "focal_flow": "Kicker Badge -> Display Hook -> Focal Visual / Subject"
+  },
+  "visual_metaphor": "An octopus has three beating hearts, bright blue blood, and a funny reason it hates swimming!",
+  "safe_zone_notes": "Keep bottom-right corner (approx. 220x70px) free of essential text or faces to avoid overlap with YouTube's video duration timestamp badge.",
+  "principles": [
+    {
+      "pillar": "Typography & Hierarchy",
+      "chapter": "Chapter 2 - Influences and creative elements",
+      "section": "Typography",
+      "pages": "p. 44",
+      "score": 0.748,
+      "excerpt": "Old style Roman fonts that have a slight stroke contrast and an oblique stress. This font group includes Venetians and Garaldes. The above type is Garamond. Italic Based on Italian handwriting from the Renaissance period where letterforms are condensed. Originally a separate type category, they were later developed..."
+    },
+    {
+      "pillar": "Colour & Screen Contrast",
+      "chapter": "Chapter 6 - The production process",
+      "section": "Specialist colour",
+      "pages": "p. 157",
+      "score": 0.751,
+      "excerpt": "156 The Fundamentals of Graphic Design The production process RGB/CMYK A colour is made up of different quantities of red, green and blue light, which can be presented as a ratio. These ratios produce different results in different colour spaces. RGB is the additive primary colour space that computer monitors use..."
+    },
+    {
+      "pillar": "Semiotics & Meaning",
+      "chapter": "Chapter 2 - Influences and creative elements",
+      "section": "Semiotics",
+      "pages": "p. 67",
+      "score": 0.801,
+      "excerpt": "An understanding of semiotics helps a designer to instil work with references that enable them to communicate multiple layers of information to a reader. Semiotic principles Designers use images to communicate. When images are developed through the application of semiotic principles, a graphic device can be made to..."
+    },
+    {
+      "pillar": "Composition & Art Direction",
+      "chapter": "Chapter 6 - The production process",
+      "section": "Specialist colour",
+      "pages": "p. 159",
+      "score": 0.726,
+      "excerpt": "This palette came into being when computer monitors were only able to display 256 colours and were chosen to match the colour palettes of leading web browsers of the time. The websafe colour palette allows for the production of six shades of red, green and blue. This palette has the highest number of distinct..."
+    },
+    {
+      "pillar": "Brief & Problem Solving",
+      "chapter": "Chapter 4 - Delivering the message",
+      "section": "Screen design",
+      "pages": "p. 126",
+      "score": 0.675,
+      "excerpt": "Packaging < Screen design > Environmental design 125 Website design Websites have become an integral visual communication tool for companies, organisations and individuals to communicate to their target audience. Websites can showcase products and services, and provide up-to-date information about news and events...."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Textbook PDF & generated local vector index (rebuildable via src/ingest_pdf.py & src/rag_pipeline.py)
+*.pdf
+data/
+
+# Environment & local secrets
+.env
+.env.*
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db

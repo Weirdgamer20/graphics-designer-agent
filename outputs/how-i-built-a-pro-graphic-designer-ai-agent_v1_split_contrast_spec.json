@@ -1,0 +1,74 @@
+{
+  "video_title": "How I Built a Pro Graphic Designer AI Agent",
+  "niche": "tech",
+  "layout": "split_contrast",
+  "hook_text": "AI DESIGN AGENT",
+  "sub_label": "",
+  "kicker_badge": "RAG + DESIGN",
+  "palette": {
+    "bg_primary": "#0B1020",
+    "bg_secondary": "#162447",
+    "accent": "#00E5FF",
+    "accent_alt": "#FF2E63",
+    "text_primary": "#FFFFFF",
+    "text_muted": "#B8C7E0",
+    "badge_bg": "#00E5FF",
+    "badge_text": "#0B1020",
+    "mood": "High-contrast futuristic clarity (RGB screen-native luminescence)"
+  },
+  "typography": {
+    "display_font": "Impact / Arial Black / Segoe UI Black (ultra-bold condensed/geometric sans)",
+    "secondary_font": "Segoe UI / Bahnschrift (clean humanist sans for kicker & sub-label)",
+    "hierarchy_rule": "Display hook occupies ~35-45% of canvas height; maximum 2-4 words for instant mobile readability."
+  },
+  "composition": {
+    "canvas": "1280x720 (16:9 YouTube standard)",
+    "archetype": "Asymmetric Split Contrast",
+    "rationale": "Uses strong left-to-right reading hierarchy: bold typographic hook on the left 55% and focal visual/subject on the right, keeping bottom-right safe from YouTube's timestamp.",
+    "focal_flow": "Kicker Badge -> Display Hook -> Focal Visual / Subject"
+  },
+  "visual_metaphor": "Use a single unmistakable focal object/portrait paired with high-contrast typographic tension to visually anchor 'AI DESIGN AGENT'.",
+  "safe_zone_notes": "Keep bottom-right corner (approx. 220x70px) free of essential text or faces to avoid overlap with YouTube's video duration timestamp badge.",
+  "principles": [
+    {
+      "pillar": "Typography & Hierarchy",
+      "chapter": "Chapter 2 - Influences and creative elements",
+      "section": "Industrialisation",
+      "pages": "pp. 31-32",
+      "score": 0.74,
+      "excerpt": "30 The Fundamentals of Graphic Design Influences and creative elements Contagious (right and below) These spreads from Contagious magazine by Why Not Associates show how design boundaries are constantly challenged. The publication abides by conventions, but is also surprising and engaging. The layered graphic..."
+    },
+    {
+      "pillar": "Colour & Screen Contrast",
+      "chapter": "Chapter 6 - The production process",
+      "section": "Specialist colour",
+      "pages": "p. 157",
+      "score": 0.743,
+      "excerpt": "The RGB colour space that computer monitors use can reproduce about 70 per cent of the colours of the spectral gamut that can be perceived by the human eye. Cyan, magenta, yellow and black (CMYK) are the subtractive primaries used in the four-colour printing process where each represents one of the print colours...."
+    },
+    {
+      "pillar": "Semiotics & Meaning",
+      "chapter": "Chapter 2 - Influences and creative elements",
+      "section": "Semiotics",
+      "pages": "p. 67",
+      "score": 0.814,
+      "excerpt": "An understanding of semiotics helps a designer to instil work with references that enable them to communicate multiple layers of information to a reader. Semiotic principles Designers use images to communicate. When images are developed through the application of semiotic principles, a graphic device can be made to..."
+    },
+    {
+      "pillar": "Composition & Art Direction",
+      "chapter": "Chapter 3 - The graphic design process",
+      "section": "Art direction",
+      "pages": "pp. 97-98",
+      "score": 0.743,
+      "excerpt": "An art director harnesses and integrates the various elements within a design to produce a certain look and feel for the resulting artwork so that it contains the required expressions and conveys the appropriate messages. Hero image The key image that a visual campaign pivots on – the focal or defining point...."
+    },
+    {
+      "pillar": "Brief & Problem Solving",
+      "chapter": "Chapter 1 - Graphic design as a discipline",
+      "section": "What is graphic designer?",
+      "pages": "pp. 15-16",
+      "score": 0.713,
+      "excerpt": "A graphic designer brings a sense of order to these concepts and arranges them in a way that gives them pace and meaning. In essence, a designer creatively structures and edits the job, and makes decisions regarding what is vital to communicate and how best to convey the message. 14 The Fundamentals of Graphic..."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "video_title": "Why Hot Water Freezes Faster Than Cold! #Shorts",
+  "niche": "education",
+  "layout": "hero_spotlight",
+  "hook_text": "WHY HOT WATER CAN",
+  "sub_label": "",
+  "kicker_badge": "THERMAL MYSTERY",
+  "palette": {
+    "bg_primary": "#141824",
+    "bg_secondary": "#283044",
+    "accent": "#FFB703",
+    "accent_alt": "#FB8500",
+    "text_primary": "#FFFFFF",
+    "text_muted": "#D8DFEE",
+    "badge_bg": "#FFB703",
+    "badge_text": "#141824",
+    "mood": "Warm editorial clarity with focal yellow callout"
+  },
+  "typography": {
+    "display_font": "Impact / Arial Black / Segoe UI Black (ultra-bold condensed/geometric sans)",
+    "secondary_font": "Segoe UI / Bahnschrift (clean humanist sans for kicker & sub-label)",
+    "hierarchy_rule": "Display hook occupies ~35-45% of canvas height; maximum 2-4 words for instant mobile readability."
+  },
+  "composition": {
+    "canvas": "1280x720 (16:9 YouTube standard)",
+    "archetype": "Hero Spotlight & Bold Type",
+    "rationale": "Creates immediate figure-ground separation with a radial focal glow and oversized display typography that remains legible at mobile feed scale.",
+    "focal_flow": "Kicker Badge -> Display Hook -> Focal Visual / Subject"
+  },
+  "visual_metaphor": "Pour hot water and cold water into a freezerunder the right conditions, the hot water can freeze first!",
+  "safe_zone_notes": "Keep bottom-right corner (approx. 220x70px) free of essential text or faces to avoid overlap with YouTube's video duration timestamp badge.",
+  "principles": [
+    {
+      "pillar": "Typography & Hierarchy",
+      "chapter": "Introduction",
+      "section": "Introduction",
+      "pages": "p. 9",
+      "score": 0.674,
+      "excerpt": "Pure Design Classics poster (above) This poster by Parent Design promotes an avant-garde furniture supplier. It uses a strong grid and is printed on bible paper. Transport and Water Management (above) Pictured is a folder created by Faydherbe / De Vringer for the Transport and Water Management Inspectorate..."
+    },
+    {
+      "pillar": "Colour & Screen Contrast",
+      "chapter": "Chapter 6 - The production process",
+      "section": "Specialist colour",
+      "pages": "p. 157",
+      "score": 0.698,
+      "excerpt": "156 The Fundamentals of Graphic Design The production process RGB/CMYK A colour is made up of different quantities of red, green and blue light, which can be presented as a ratio. These ratios produce different results in different colour spaces. RGB is the additive primary colour space that computer monitors use..."
+    },
+    {
+      "pillar": "Semiotics & Meaning",
+      "chapter": "Chapter 2 - Influences and creative elements",
+      "section": "Semiotics",
+      "pages": "p. 67",
+      "score": 0.774,
+      "excerpt": "An understanding of semiotics helps a designer to instil work with references that enable them to communicate multiple layers of information to a reader. Semiotic principles Designers use images to communicate. When images are developed through the application of semiotic principles, a graphic device can be made to..."
+    },
+    {
+      "pillar": "Composition & Art Direction",
+      "chapter": "Chapter 3 - The graphic design process",
+      "section": "Art direction",
+      "pages": "pp. 97-98",
+      "score": 0.683,
+      "excerpt": "An art director harnesses and integrates the various elements within a design to produce a certain look and feel for the resulting artwork so that it contains the required expressions and conveys the appropriate messages. Hero image The key image that a visual campaign pivots on – the focal or defining point...."
+    },
+    {
+      "pillar": "Brief & Problem Solving",
+      "chapter": "Chapter 4 - Delivering the message",
+      "section": "Information design",
+      "pages": "p. 119",
+      "score": 0.634,
+      "excerpt": "The use of diagrams can often communicate better than words, which is why assembly instructions usually include pictures or illustrations. This is also the reason why many utility bills now include consumption graphs, allowing consumers to see how their rate of consumption changes from month to month. 118 The..."
+    }
+  ]
+}
